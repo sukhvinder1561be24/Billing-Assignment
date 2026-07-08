@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Billing Assignment</title>
+    <style>
+        .container{
+            display:"flex-grid";
+            justify-content: "center";
+            border:2px solid rgb(62, 105, 185);
+            padding: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <input type="text" placeholder="Enter Product Code" id ="prd-code"><br><br>
+        <input type="text" placeholder="Enter Product Name" id ="prd-name"><br><br>
+        <input type="number" placeholder="Enter Product Price" id = "prd-prc"><br><br>
+        <input type="number" placeholder="Enter Product Quantity" id ="prd-qty"><br><br>
+        <button id="add-item-btn">Add to Cart</button>
+
+    </div>
+    <div>
+        <table id="cart-id">
+            <thead>
+                <tr>
+                    <td>Product Code</td>
+                    <td>Product Name</td>
+                    <td>Product Price</td>
+                    <td>Product Quantity</td>
+                    <td>Total Amount</td>
+                </tr>
+            </thead>
+            
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
