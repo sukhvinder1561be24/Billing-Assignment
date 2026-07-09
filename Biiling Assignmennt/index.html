@@ -1,41 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Billing Assignment</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
     <style>
+        #main{
+            min-width:100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap:10px;
+        }
         .container{
-            display:"flex-grid";
-            justify-content: "center";
-            border:2px solid rgb(62, 105, 185);
-            padding: 10px;
+
+            width: 20vw;
+            display: flex;
+            flex-direction: column;
+        gap:5px;
+        }
+        #cart-item{
+            display: none;
+            border:2px solid black;
+            border-collapse: collapse;
+        }
+        #cart-item tr, #cart-item td{
+            border:2px solid black;
+            padding:5px;
         }
 
     </style>
+    
+    
 </head>
-
 <body>
-    <div class="container">
-        <input type="text" placeholder="Enter Product Code" id ="prd-code"><br><br>
-        <input type="text" placeholder="Enter Product Name" id ="prd-name"><br><br>
-        <input type="number" placeholder="Enter Product Price" id = "prd-prc"><br><br>
-        <input type="number" placeholder="Enter Product Quantity" id ="prd-qty"><br><br>
-        <button id="add-item-btn">Add to Cart</button>
-
+    <div id="main">
+        <div class="container">
+        <input  type="text" id="prd-code" placeholder=" Enter product code">
+        <input type="text" id="prd-Name" placeholder=" Enter product Name">
+        <input type="number" id="prd-price" placeholder=" Enter product price">
+        <input type="number" id="prd-quantity" placeholder=" Enter product quantity">
+        <button id="add-item-btn">Add to cart</button>
+        
     </div>
     <div>
-        <table id="cart-id">
+        <table id="cart-item" >
             <thead>
                 <tr>
-                    <td>Product Code</td>
-                    <td>Product Name</td>
-                    <td>Product Price</td>
-                    <td>Product Quantity</td>
-                    <td>Total Amount</td>
+                    <th>product code</th>
+                    <th>product Name</th>
+                    <th>product quantity</th>
+                    <th>product price</th>
+                    <th>Total ammount</th>
+                    <th>Action</td>
                 </tr>
             </thead>
-            
-        </table>
+            <tbody id="table-body"> 
+
+            </tbody>
+    </table>
     </div>
+
+    <div id="billing-summary">
+
+    </div>
+    <button id="invoice-btn">Generate Invoice</button>
+    <div id="invoice">
+
+
+    </div>
+
+    </div>
+    
     <script src="script.js"></script>
+    
 </body>
 </html>
